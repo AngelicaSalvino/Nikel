@@ -95,7 +95,7 @@ O **Nikel** foi o projeto principal do módulo introdutório, e representa uma s
 💼 Desenvolvedora Front-end em formação  
 
 📧 [Angélica Salvino e-mail](mailto:angelica-salvino@hotmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/angelicasalvino/) • [GitHub](https://github.com/AngelicaSalvino)
+🔗 [LinkedIn](https://www.linkedin.com/in/angelica-salvino/) • [GitHub](https://github.com/AngelicaSalvino)
 
 ---
 
